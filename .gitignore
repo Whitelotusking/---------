@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+
+# Virtual env
+.venv/
+.pip-cache/
+
+# Training outputs (large files)
+out/
+logs/
+*.pth
+*.bin
+*.tar.gz
+
+# Misc
+.mamba-root/
+.mamba-bin/
+.mamba/
+.DS_Store
+*.swp
+*.swo
+*~

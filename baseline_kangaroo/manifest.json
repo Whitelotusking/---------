@@ -1,0 +1,42 @@
+{
+  "created_at": "2026-06-26 11:26:54 CST",
+  "description": "Canonical Kangaroo baseline folder. num_envs=128, num_steps=128, mp_workers=16. Seed0/seed1 copied at 20M checkpoint; seed2 will be launched here.",
+  "baseline_settings": {
+    "env_name": "kangaroo",
+    "num_envs": 128,
+    "num_steps": 128,
+    "mp_num_workers": 16,
+    "save_steps": 5000000,
+    "canonical_checkpoint_step": 20000000
+  },
+  "seeds": {
+    "0": {
+      "source_run_dir": "repeat_baseline/out/runs/kangaroo_softmax_blender_logic_lr_0.00025_llr_0.00025_blr_0.00025_gamma_0.99_bentcoef_0.01_numenvs_128_steps_128_backend_mp_workers_16__0",
+      "canonical_run_dir": "baseline_kangaroo/out/runs/kangaroo_softmax_blender_logic_lr_0.00025_llr_0.00025_blr_0.00025_gamma_0.99_bentcoef_0.01_numenvs_128_steps_128_backend_mp_workers_16__0",
+      "checkpoint_20m": "baseline_kangaroo/out/runs/kangaroo_softmax_blender_logic_lr_0.00025_llr_0.00025_blr_0.00025_gamma_0.99_bentcoef_0.01_numenvs_128_steps_128_backend_mp_workers_16__0/checkpoints/step_20000000.pth",
+      "log": "baseline_kangaroo/logs/numenvs_128/seed_0.log",
+      "episodes_until_20m": 4834,
+      "last_global_step_le_20m": 19986432,
+      "latest_logged_global_step_before_copy": 19986432
+    },
+    "1": {
+      "source_run_dir": "repeat_baseline/out/runs/kangaroo_softmax_blender_logic_lr_0.00025_llr_0.00025_blr_0.00025_gamma_0.99_bentcoef_0.01_numenvs_128_steps_128_backend_mp_workers_16__1",
+      "canonical_run_dir": "baseline_kangaroo/out/runs/kangaroo_softmax_blender_logic_lr_0.00025_llr_0.00025_blr_0.00025_gamma_0.99_bentcoef_0.01_numenvs_128_steps_128_backend_mp_workers_16__1",
+      "checkpoint_20m": "baseline_kangaroo/out/runs/kangaroo_softmax_blender_logic_lr_0.00025_llr_0.00025_blr_0.00025_gamma_0.99_bentcoef_0.01_numenvs_128_steps_128_backend_mp_workers_16__1/checkpoints/step_20000000.pth",
+      "log": "baseline_kangaroo/logs/numenvs_128/seed_1.log",
+      "episodes_until_20m": 5163,
+      "last_global_step_le_20m": 19985024,
+      "latest_logged_global_step_before_copy": 19985024
+    }
+  },
+  "seed2_launch": {
+    "launched_at": "2026-06-26 11:28:11 CST",
+    "gpu": 1,
+    "total_timesteps_requested": 20005000,
+    "reason_for_20005000": "batch-aligned run crosses 20,000,000 so train_blenderl.py saves step_20000000.pth",
+    "pid_file": "baseline_kangaroo/pids/numenvs_128/seed_2.pid",
+    "log": "baseline_kangaroo/logs/numenvs_128/seed_2.log",
+    "expected_run_dir": "baseline_kangaroo/out/runs/kangaroo_softmax_blender_logic_lr_0.00025_llr_0.00025_blr_0.00025_gamma_0.99_bentcoef_0.01_numenvs_128_steps_128_backend_mp_workers_16__2",
+    "expected_checkpoint_20m": "baseline_kangaroo/out/runs/kangaroo_softmax_blender_logic_lr_0.00025_llr_0.00025_blr_0.00025_gamma_0.99_bentcoef_0.01_numenvs_128_steps_128_backend_mp_workers_16__2/checkpoints/step_20000000.pth"
+  }
+}

@@ -1,0 +1,5 @@
+neural_agent(X):-coily_close(P,Co).
+neural_agent(X):-purple_ball_close(P,PB).
+neural_agent(X):-red_ball_close(P,RB).
+neural_agent(X):-green_ball_close(P,GB).
+neural_agent(X):-sam_close(P,S).

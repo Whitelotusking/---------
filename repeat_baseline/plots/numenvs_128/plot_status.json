@@ -1,0 +1,29 @@
+{
+  "0": {
+    "episodes": 9332,
+    "latest_raw_return": 130400.0,
+    "latest_processed_return": 6458.0,
+    "last_100_mean_raw_return": 130727.0,
+    "last_100_mean_processed_return": 5975.65,
+    "max_raw_return": 136700.0,
+    "max_processed_return": 39819.0
+  },
+  "1": {
+    "episodes": 5626,
+    "latest_raw_return": 130200.0,
+    "latest_processed_return": 16866.0,
+    "last_100_mean_raw_return": 108169.0,
+    "last_100_mean_processed_return": 6164.38,
+    "max_raw_return": 133700.0,
+    "max_processed_return": 28480.0
+  },
+  "2": {
+    "episodes": 0,
+    "latest_raw_return": null,
+    "latest_processed_return": null,
+    "last_100_mean_raw_return": null,
+    "last_100_mean_processed_return": null,
+    "max_raw_return": null,
+    "max_processed_return": null
+  }
+}

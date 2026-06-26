@@ -1,0 +1,22 @@
+{
+  "seaquest_seed0": {
+    "episodes": 20907,
+    "max_step": 20003456,
+    "last_step": 20003456,
+    "episodic_return_last100_mean": 528.8,
+    "episodic_return_max": 2240.0,
+    "game_return_last100_mean": 62.385,
+    "game_return_max": 467.0,
+    "length_last100_mean": 4556.38
+  },
+  "kangaroo_seed2": {
+    "episodes": 20513,
+    "max_step": 13259776,
+    "last_step": 13259776,
+    "episodic_return_last100_mean": 700.0,
+    "episodic_return_max": 2900.0,
+    "game_return_last100_mean": 13.98,
+    "game_return_max": 123.0,
+    "length_last100_mean": 2682.36
+  }
+}

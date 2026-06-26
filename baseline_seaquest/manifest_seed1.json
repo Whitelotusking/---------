@@ -1,0 +1,17 @@
+{
+  "env_name": "seaquest",
+  "seed": 1,
+  "gpu": 1,
+  "num_envs": 128,
+  "num_steps": 128,
+  "batch_size": 16384,
+  "num_minibatches": 4,
+  "minibatch_size": 4096,
+  "mp_num_workers": 32,
+  "total_timesteps": 20005000,
+  "save_steps": 5000000,
+  "out_path": "baseline_seaquest/out",
+  "log": "baseline_seaquest/logs/numenvs_128/seed_1.log",
+  "pid": 1078738,
+  "launched_at": "2026-06-26T17:27:27+08:00"
+}

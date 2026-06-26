@@ -1,0 +1,1446 @@
+[
+  {
+    "action": 2,
+    "action_name": "UP",
+    "seed": 0,
+    "wrappers": true,
+    "start_trace": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "initial_player": null,
+    "final_trace_tail": [
+      null,
+      null,
+      [
+        82,
+        29
+      ],
+      [
+        82,
+        76
+      ],
+      [
+        82,
+        124
+      ],
+      [
+        82,
+        172
+      ],
+      [
+        82,
+        -39
+      ],
+      [
+        82,
+        -39
+      ]
+    ],
+    "final_player": [
+      82,
+      -39
+    ],
+    "initial_cube": null,
+    "final_cube": [
+      78,
+      36
+    ],
+    "player_delta": null,
+    "cube_delta": null,
+    "reward_sum": 0.0,
+    "done": false,
+    "trunc": false,
+    "visible_objects": [
+      {
+        "category": "Player",
+        "center": [
+          82.0,
+          -39.0
+        ],
+        "rgb": [
+          181,
+          83,
+          40
+        ]
+      },
+      {
+        "category": "Cube",
+        "center": [
+          78.0,
+          36.5
+        ],
+        "rgb": [
+          45,
+          87,
+          176
+        ]
+      },
+      {
+        "category": "Cube",
+        "center": [
+          66.0,
+          64.5
+        ],
+        "rgb": [
+          45,
+          87,
+          176
+        ]
+      },
+      {
+        "category": "Cube",
+        "center": [
+          94.0,
+          64.5
+        ],
+        "rgb": [
+          45,
+          87,
+          176
+        ]
+      },
+      {
+        "category": "Cube",
+        "center": [
+          54.0,
+          93.5
+        ],
+        "rgb": [
+          45,
+          87,
+          176
+        ]
+      },
+      {
+        "category": "Cube",
+        "center": [
+          78.0,
+          93.5
+        ],
+        "rgb": [
+          45,
+          87,
+          176
+        ]
+      },
+      {
+        "category": "Cube",
+        "center": [
+          106.0,
+          93.5
+        ],
+        "rgb": [
+          45,
+          87,
+          176
+        ]
+      },
+      {
+        "category": "Cube",
+        "center": [
+          42.0,
+          122.5
+        ],
+        "rgb": [
+          45,
+          87,
+          176
+        ]
+      },
+      {
+        "category": "Cube",
+        "center": [
+          66.0,
+          122.5
+        ],
+        "rgb": [
+          45,
+          87,
+          176
+        ]
+      },
+      {
+        "category": "Cube",
+        "center": [
+          94.0,
+          122.5
+        ],
+        "rgb": [
+          45,
+          87,
+          176
+        ]
+      },
+      {
+        "category": "Cube",
+        "center": [
+          118.0,
+          122.5
+        ],
+        "rgb": [
+          45,
+          87,
+          176
+        ]
+      },
+      {
+        "category": "Cube",
+        "center": [
+          30.0,
+          151.5
+        ],
+        "rgb": [
+          45,
+          87,
+          176
+        ]
+      },
+      {
+        "category": "Cube",
+        "center": [
+          54.0,
+          151.5
+        ],
+        "rgb": [
+          45,
+          87,
+          176
+        ]
+      },
+      {
+        "category": "Cube",
+        "center": [
+          78.0,
+          151.5
+        ],
+        "rgb": [
+          45,
+          87,
+          176
+        ]
+      },
+      {
+        "category": "Cube",
+        "center": [
+          106.0,
+          151.5
+        ],
+        "rgb": [
+          45,
+          87,
+          176
+        ]
+      },
+      {
+        "category": "Cube",
+        "center": [
+          130.0,
+          151.5
+        ],
+        "rgb": [
+          45,
+          87,
+          176
+        ]
+      },
+      {
+        "category": "Cube",
+        "center": [
+          18.0,
+          180.5
+        ],
+        "rgb": [
+          45,
+          87,
+          176
+        ]
+      },
+      {
+        "category": "Cube",
+        "center": [
+          42.0,
+          180.5
+        ],
+        "rgb": [
+          45,
+          87,
+          176
+        ]
+      },
+      {
+        "category": "Cube",
+        "center": [
+          66.0,
+          180.5
+        ],
+        "rgb": [
+          45,
+          87,
+          176
+        ]
+      },
+      {
+        "category": "Cube",
+        "center": [
+          94.0,
+          180.5
+        ],
+        "rgb": [
+          45,
+          87,
+          176
+        ]
+      },
+      {
+        "category": "Cube",
+        "center": [
+          118.0,
+          180.5
+        ],
+        "rgb": [
+          45,
+          87,
+          176
+        ]
+      },
+      {
+        "category": "Cube",
+        "center": [
+          142.0,
+          180.5
+        ],
+        "rgb": [
+          45,
+          87,
+          176
+        ]
+      },
+      {
+        "category": "Disk",
+        "center": [
+          16.0,
+          139.0
+        ],
+        "rgb": [
+          146,
+          70,
+          192
+        ]
+      },
+      {
+        "category": "Disk",
+        "center": [
+          144.0,
+          139.0
+        ],
+        "rgb": [
+          146,
+          70,
+          192
+        ]
+      },
+      {
+        "category": "Sam",
+        "center": [
+          94.0,
+          51.0
+        ],
+        "rgb": [
+          50,
+          132,
+          50
+        ]
+      }
+    ]
+  },
+  {
+    "action": 3,
+    "action_name": "RIGHT",
+    "seed": 0,
+    "wrappers": true,
+    "start_trace": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "initial_player": null,
+    "final_trace_tail": [
+      [
+        90,
+        47
+      ],
+      [
+        102,
+        51
+      ],
+      [
+        106,
+        80
+      ],
+      [
+        116,
+        82
+      ],
+      [
+        118,
+        113
+      ],
+      [
+        130,
+        113
+      ],
+      [
+        130,
+        141
+      ],
+      [
+        142,
+        145
+      ]
+    ],
+    "final_player": [
+      142,
+      145
+    ],
+    "initial_cube": null,
+    "final_cube": [
+      130,
+      151
+    ],
+    "player_delta": null,
+    "cube_delta": null,
+    "reward_sum": 4.0,
+    "done": false,
+    "trunc": false,
+    "visible_objects": [
+      {
+        "category": "Player",
+        "center": [
+          142.0,
+          145.0
+        ],
+        "rgb": [
+          181,
+          83,
+          40
+        ]
+      },
+      {
+        "category": "Cube",
+        "center": [
+          78.0,
+          36.5
+        ],
+        "rgb": [
+          45,
+          87,
+          176
+        ]
+      },
+      {
+        "category": "Cube",
+        "center": [
+          66.0,
+          64.5
+        ],
+        "rgb": [
+          45,
+          87,
+          176
+        ]
+      },
+      {
+        "category": "Cube",
+        "center": [
+          94.0,
+          64.5
+        ],
+        "rgb": [
+          45,
+          87,
+          176
+        ]
+      },
+      {
+        "category": "Cube",
+        "center": [
+          54.0,
+          93.5
+        ],
+        "rgb": [
+          45,
+          87,
+          176
+        ]
+      },
+      {
+        "category": "Cube",
+        "center": [
+          78.0,
+          93.5
+        ],
+        "rgb": [
+          45,
+          87,
+          176
+        ]
+      },
+      {
+        "category": "Cube",
+        "center": [
+          106.0,
+          93.5
+        ],
+        "rgb": [
+          210,
+          210,
+          64
+        ]
+      },
+      {
+        "category": "Cube",
+        "center": [
+          42.0,
+          122.5
+        ],
+        "rgb": [
+          45,
+          87,
+          176
+        ]
+      },
+      {
+        "category": "Cube",
+        "center": [
+          66.0,
+          122.5
+        ],
+        "rgb": [
+          45,
+          87,
+          176
+        ]
+      },
+      {
+        "category": "Cube",
+        "center": [
+          94.0,
+          122.5
+        ],
+        "rgb": [
+          45,
+          87,
+          176
+        ]
+      },
+      {
+        "category": "Cube",
+        "center": [
+          118.0,
+          122.5
+        ],
+        "rgb": [
+          210,
+          210,
+          64
+        ]
+      },
+      {
+        "category": "Cube",
+        "center": [
+          30.0,
+          151.5
+        ],
+        "rgb": [
+          45,
+          87,
+          176
+        ]
+      },
+      {
+        "category": "Cube",
+        "center": [
+          54.0,
+          151.5
+        ],
+        "rgb": [
+          45,
+          87,
+          176
+        ]
+      },
+      {
+        "category": "Cube",
+        "center": [
+          78.0,
+          151.5
+        ],
+        "rgb": [
+          45,
+          87,
+          176
+        ]
+      },
+      {
+        "category": "Cube",
+        "center": [
+          106.0,
+          151.5
+        ],
+        "rgb": [
+          45,
+          87,
+          176
+        ]
+      },
+      {
+        "category": "Cube",
+        "center": [
+          130.0,
+          151.5
+        ],
+        "rgb": [
+          210,
+          210,
+          64
+        ]
+      },
+      {
+        "category": "Cube",
+        "center": [
+          18.0,
+          180.5
+        ],
+        "rgb": [
+          45,
+          87,
+          176
+        ]
+      },
+      {
+        "category": "Cube",
+        "center": [
+          42.0,
+          180.5
+        ],
+        "rgb": [
+          45,
+          87,
+          176
+        ]
+      },
+      {
+        "category": "Cube",
+        "center": [
+          66.0,
+          180.5
+        ],
+        "rgb": [
+          45,
+          87,
+          176
+        ]
+      },
+      {
+        "category": "Cube",
+        "center": [
+          94.0,
+          180.5
+        ],
+        "rgb": [
+          45,
+          87,
+          176
+        ]
+      },
+      {
+        "category": "Cube",
+        "center": [
+          118.0,
+          180.5
+        ],
+        "rgb": [
+          45,
+          87,
+          176
+        ]
+      },
+      {
+        "category": "Cube",
+        "center": [
+          142.0,
+          180.5
+        ],
+        "rgb": [
+          45,
+          87,
+          176
+        ]
+      },
+      {
+        "category": "Disk",
+        "center": [
+          16.0,
+          139.0
+        ],
+        "rgb": [
+          104,
+          25,
+          154
+        ]
+      },
+      {
+        "category": "Disk",
+        "center": [
+          144.0,
+          139.0
+        ],
+        "rgb": [
+          104,
+          25,
+          154
+        ]
+      },
+      {
+        "category": "Sam",
+        "center": [
+          94.0,
+          51.0
+        ],
+        "rgb": [
+          50,
+          132,
+          50
+        ]
+      }
+    ]
+  },
+  {
+    "action": 4,
+    "action_name": "LEFT",
+    "seed": 0,
+    "wrappers": true,
+    "start_trace": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "initial_player": null,
+    "final_trace_tail": [
+      null,
+      null,
+      [
+        66,
+        27
+      ],
+      [
+        66,
+        45
+      ],
+      [
+        66,
+        92
+      ],
+      [
+        66,
+        140
+      ],
+      [
+        66,
+        188
+      ],
+      [
+        66,
+        -41
+      ]
+    ],
+    "final_player": [
+      66,
+      -41
+    ],
+    "initial_cube": null,
+    "final_cube": [
+      78,
+      36
+    ],
+    "player_delta": null,
+    "cube_delta": null,
+    "reward_sum": 0.0,
+    "done": false,
+    "trunc": false,
+    "visible_objects": [
+      {
+        "category": "Player",
+        "center": [
+          66.0,
+          -41.0
+        ],
+        "rgb": [
+          181,
+          83,
+          40
+        ]
+      },
+      {
+        "category": "Cube",
+        "center": [
+          78.0,
+          36.5
+        ],
+        "rgb": [
+          45,
+          87,
+          176
+        ]
+      },
+      {
+        "category": "Cube",
+        "center": [
+          66.0,
+          64.5
+        ],
+        "rgb": [
+          45,
+          87,
+          176
+        ]
+      },
+      {
+        "category": "Cube",
+        "center": [
+          94.0,
+          64.5
+        ],
+        "rgb": [
+          45,
+          87,
+          176
+        ]
+      },
+      {
+        "category": "Cube",
+        "center": [
+          54.0,
+          93.5
+        ],
+        "rgb": [
+          45,
+          87,
+          176
+        ]
+      },
+      {
+        "category": "Cube",
+        "center": [
+          78.0,
+          93.5
+        ],
+        "rgb": [
+          45,
+          87,
+          176
+        ]
+      },
+      {
+        "category": "Cube",
+        "center": [
+          106.0,
+          93.5
+        ],
+        "rgb": [
+          45,
+          87,
+          176
+        ]
+      },
+      {
+        "category": "Cube",
+        "center": [
+          42.0,
+          122.5
+        ],
+        "rgb": [
+          45,
+          87,
+          176
+        ]
+      },
+      {
+        "category": "Cube",
+        "center": [
+          66.0,
+          122.5
+        ],
+        "rgb": [
+          45,
+          87,
+          176
+        ]
+      },
+      {
+        "category": "Cube",
+        "center": [
+          94.0,
+          122.5
+        ],
+        "rgb": [
+          45,
+          87,
+          176
+        ]
+      },
+      {
+        "category": "Cube",
+        "center": [
+          118.0,
+          122.5
+        ],
+        "rgb": [
+          45,
+          87,
+          176
+        ]
+      },
+      {
+        "category": "Cube",
+        "center": [
+          30.0,
+          151.5
+        ],
+        "rgb": [
+          45,
+          87,
+          176
+        ]
+      },
+      {
+        "category": "Cube",
+        "center": [
+          54.0,
+          151.5
+        ],
+        "rgb": [
+          45,
+          87,
+          176
+        ]
+      },
+      {
+        "category": "Cube",
+        "center": [
+          78.0,
+          151.5
+        ],
+        "rgb": [
+          45,
+          87,
+          176
+        ]
+      },
+      {
+        "category": "Cube",
+        "center": [
+          106.0,
+          151.5
+        ],
+        "rgb": [
+          45,
+          87,
+          176
+        ]
+      },
+      {
+        "category": "Cube",
+        "center": [
+          130.0,
+          151.5
+        ],
+        "rgb": [
+          45,
+          87,
+          176
+        ]
+      },
+      {
+        "category": "Cube",
+        "center": [
+          18.0,
+          180.5
+        ],
+        "rgb": [
+          45,
+          87,
+          176
+        ]
+      },
+      {
+        "category": "Cube",
+        "center": [
+          42.0,
+          180.5
+        ],
+        "rgb": [
+          45,
+          87,
+          176
+        ]
+      },
+      {
+        "category": "Cube",
+        "center": [
+          66.0,
+          180.5
+        ],
+        "rgb": [
+          45,
+          87,
+          176
+        ]
+      },
+      {
+        "category": "Cube",
+        "center": [
+          94.0,
+          180.5
+        ],
+        "rgb": [
+          45,
+          87,
+          176
+        ]
+      },
+      {
+        "category": "Cube",
+        "center": [
+          118.0,
+          180.5
+        ],
+        "rgb": [
+          45,
+          87,
+          176
+        ]
+      },
+      {
+        "category": "Cube",
+        "center": [
+          142.0,
+          180.5
+        ],
+        "rgb": [
+          45,
+          87,
+          176
+        ]
+      },
+      {
+        "category": "Disk",
+        "center": [
+          16.0,
+          139.0
+        ],
+        "rgb": [
+          146,
+          70,
+          192
+        ]
+      },
+      {
+        "category": "Disk",
+        "center": [
+          144.0,
+          139.0
+        ],
+        "rgb": [
+          146,
+          70,
+          192
+        ]
+      },
+      {
+        "category": "Sam",
+        "center": [
+          94.0,
+          51.0
+        ],
+        "rgb": [
+          50,
+          132,
+          50
+        ]
+      }
+    ]
+  },
+  {
+    "action": 5,
+    "action_name": "DOWN",
+    "seed": 0,
+    "wrappers": true,
+    "start_trace": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "initial_player": null,
+    "final_trace_tail": [
+      [
+        66,
+        47
+      ],
+      [
+        58,
+        51
+      ],
+      [
+        54,
+        80
+      ],
+      [
+        44,
+        82
+      ],
+      [
+        42,
+        113
+      ],
+      [
+        30,
+        113
+      ],
+      [
+        30,
+        141
+      ],
+      [
+        18,
+        145
+      ]
+    ],
+    "final_player": [
+      18,
+      145
+    ],
+    "initial_cube": null,
+    "final_cube": [
+      30,
+      151
+    ],
+    "player_delta": null,
+    "cube_delta": null,
+    "reward_sum": 4.0,
+    "done": false,
+    "trunc": false,
+    "visible_objects": [
+      {
+        "category": "Player",
+        "center": [
+          18.0,
+          145.0
+        ],
+        "rgb": [
+          181,
+          83,
+          40
+        ]
+      },
+      {
+        "category": "Cube",
+        "center": [
+          78.0,
+          36.5
+        ],
+        "rgb": [
+          45,
+          87,
+          176
+        ]
+      },
+      {
+        "category": "Cube",
+        "center": [
+          66.0,
+          64.5
+        ],
+        "rgb": [
+          210,
+          210,
+          64
+        ]
+      },
+      {
+        "category": "Cube",
+        "center": [
+          94.0,
+          64.5
+        ],
+        "rgb": [
+          45,
+          87,
+          176
+        ]
+      },
+      {
+        "category": "Cube",
+        "center": [
+          54.0,
+          93.5
+        ],
+        "rgb": [
+          210,
+          210,
+          64
+        ]
+      },
+      {
+        "category": "Cube",
+        "center": [
+          78.0,
+          93.5
+        ],
+        "rgb": [
+          45,
+          87,
+          176
+        ]
+      },
+      {
+        "category": "Cube",
+        "center": [
+          106.0,
+          93.5
+        ],
+        "rgb": [
+          45,
+          87,
+          176
+        ]
+      },
+      {
+        "category": "Cube",
+        "center": [
+          42.0,
+          122.5
+        ],
+        "rgb": [
+          210,
+          210,
+          64
+        ]
+      },
+      {
+        "category": "Cube",
+        "center": [
+          66.0,
+          122.5
+        ],
+        "rgb": [
+          45,
+          87,
+          176
+        ]
+      },
+      {
+        "category": "Cube",
+        "center": [
+          94.0,
+          122.5
+        ],
+        "rgb": [
+          45,
+          87,
+          176
+        ]
+      },
+      {
+        "category": "Cube",
+        "center": [
+          118.0,
+          122.5
+        ],
+        "rgb": [
+          45,
+          87,
+          176
+        ]
+      },
+      {
+        "category": "Cube",
+        "center": [
+          30.0,
+          151.5
+        ],
+        "rgb": [
+          210,
+          210,
+          64
+        ]
+      },
+      {
+        "category": "Cube",
+        "center": [
+          54.0,
+          151.5
+        ],
+        "rgb": [
+          45,
+          87,
+          176
+        ]
+      },
+      {
+        "category": "Cube",
+        "center": [
+          78.0,
+          151.5
+        ],
+        "rgb": [
+          45,
+          87,
+          176
+        ]
+      },
+      {
+        "category": "Cube",
+        "center": [
+          106.0,
+          151.5
+        ],
+        "rgb": [
+          45,
+          87,
+          176
+        ]
+      },
+      {
+        "category": "Cube",
+        "center": [
+          130.0,
+          151.5
+        ],
+        "rgb": [
+          45,
+          87,
+          176
+        ]
+      },
+      {
+        "category": "Cube",
+        "center": [
+          18.0,
+          180.5
+        ],
+        "rgb": [
+          45,
+          87,
+          176
+        ]
+      },
+      {
+        "category": "Cube",
+        "center": [
+          42.0,
+          180.5
+        ],
+        "rgb": [
+          45,
+          87,
+          176
+        ]
+      },
+      {
+        "category": "Cube",
+        "center": [
+          66.0,
+          180.5
+        ],
+        "rgb": [
+          45,
+          87,
+          176
+        ]
+      },
+      {
+        "category": "Cube",
+        "center": [
+          94.0,
+          180.5
+        ],
+        "rgb": [
+          45,
+          87,
+          176
+        ]
+      },
+      {
+        "category": "Cube",
+        "center": [
+          118.0,
+          180.5
+        ],
+        "rgb": [
+          45,
+          87,
+          176
+        ]
+      },
+      {
+        "category": "Cube",
+        "center": [
+          142.0,
+          180.5
+        ],
+        "rgb": [
+          45,
+          87,
+          176
+        ]
+      },
+      {
+        "category": "Disk",
+        "center": [
+          16.0,
+          139.0
+        ],
+        "rgb": [
+          104,
+          25,
+          154
+        ]
+      },
+      {
+        "category": "Disk",
+        "center": [
+          144.0,
+          139.0
+        ],
+        "rgb": [
+          104,
+          25,
+          154
+        ]
+      },
+      {
+        "category": "Sam",
+        "center": [
+          94.0,
+          51.0
+        ],
+        "rgb": [
+          50,
+          132,
+          50
+        ]
+      }
+    ]
+  }
+]

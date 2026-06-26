@@ -1,0 +1,834 @@
+[
+  {
+    "prefix_action": 3,
+    "prefix_action_name": "RIGHT",
+    "action": 2,
+    "action_name": "UP",
+    "seed": 0,
+    "wrappers": false,
+    "prefix_trace_tail": [
+      [
+        78,
+        27
+      ],
+      [
+        78,
+        27
+      ],
+      [
+        78,
+        27
+      ],
+      [
+        78,
+        27
+      ],
+      [
+        78,
+        27
+      ],
+      [
+        78,
+        27
+      ],
+      [
+        78,
+        27
+      ],
+      [
+        78,
+        27
+      ]
+    ],
+    "initial_player": [
+      78,
+      27
+    ],
+    "initial_cube": [
+      78,
+      36
+    ],
+    "trace_tail": [
+      [
+        82,
+        -39
+      ],
+      [
+        82,
+        -39
+      ],
+      [
+        82,
+        -39
+      ],
+      [
+        82,
+        -39
+      ],
+      [
+        82,
+        -39
+      ],
+      [
+        82,
+        -39
+      ],
+      [
+        82,
+        -39
+      ],
+      [
+        82,
+        -39
+      ]
+    ],
+    "final_player": [
+      82,
+      -39
+    ],
+    "final_cube": [
+      78,
+      36
+    ],
+    "player_delta": [
+      4,
+      -66
+    ],
+    "cube_delta": [
+      0,
+      0
+    ],
+    "reward_sum": 0.0,
+    "prefix_reward_sum": 0.0,
+    "done": false,
+    "trunc": false
+  },
+  {
+    "prefix_action": 3,
+    "prefix_action_name": "RIGHT",
+    "action": 3,
+    "action_name": "RIGHT",
+    "seed": 0,
+    "wrappers": false,
+    "prefix_trace_tail": [
+      [
+        78,
+        27
+      ],
+      [
+        78,
+        27
+      ],
+      [
+        78,
+        27
+      ],
+      [
+        78,
+        27
+      ],
+      [
+        78,
+        27
+      ],
+      [
+        78,
+        27
+      ],
+      [
+        78,
+        27
+      ],
+      [
+        78,
+        27
+      ]
+    ],
+    "initial_player": [
+      78,
+      27
+    ],
+    "initial_cube": [
+      78,
+      36
+    ],
+    "trace_tail": [
+      [
+        94,
+        55
+      ],
+      [
+        94,
+        55
+      ],
+      [
+        94,
+        55
+      ],
+      [
+        94,
+        55
+      ],
+      [
+        94,
+        55
+      ],
+      [
+        94,
+        55
+      ],
+      [
+        94,
+        55
+      ],
+      [
+        94,
+        55
+      ]
+    ],
+    "final_player": [
+      94,
+      55
+    ],
+    "final_cube": [
+      94,
+      64
+    ],
+    "player_delta": [
+      16,
+      28
+    ],
+    "cube_delta": [
+      16,
+      28
+    ],
+    "reward_sum": 325.0,
+    "prefix_reward_sum": 0.0,
+    "done": false,
+    "trunc": false
+  },
+  {
+    "prefix_action": 3,
+    "prefix_action_name": "RIGHT",
+    "action": 4,
+    "action_name": "LEFT",
+    "seed": 0,
+    "wrappers": false,
+    "prefix_trace_tail": [
+      [
+        78,
+        27
+      ],
+      [
+        78,
+        27
+      ],
+      [
+        78,
+        27
+      ],
+      [
+        78,
+        27
+      ],
+      [
+        78,
+        27
+      ],
+      [
+        78,
+        27
+      ],
+      [
+        78,
+        27
+      ],
+      [
+        78,
+        27
+      ]
+    ],
+    "initial_player": [
+      78,
+      27
+    ],
+    "initial_cube": [
+      78,
+      36
+    ],
+    "trace_tail": [
+      [
+        66,
+        194
+      ],
+      [
+        66,
+        206
+      ],
+      [
+        66,
+        -41
+      ],
+      [
+        66,
+        -41
+      ],
+      [
+        66,
+        -41
+      ],
+      [
+        66,
+        -41
+      ],
+      [
+        66,
+        -41
+      ],
+      [
+        66,
+        -41
+      ]
+    ],
+    "final_player": [
+      66,
+      -41
+    ],
+    "final_cube": [
+      78,
+      36
+    ],
+    "player_delta": [
+      -12,
+      -68
+    ],
+    "cube_delta": [
+      0,
+      0
+    ],
+    "reward_sum": 0.0,
+    "prefix_reward_sum": 0.0,
+    "done": false,
+    "trunc": false
+  },
+  {
+    "prefix_action": 3,
+    "prefix_action_name": "RIGHT",
+    "action": 5,
+    "action_name": "DOWN",
+    "seed": 0,
+    "wrappers": false,
+    "prefix_trace_tail": [
+      [
+        78,
+        27
+      ],
+      [
+        78,
+        27
+      ],
+      [
+        78,
+        27
+      ],
+      [
+        78,
+        27
+      ],
+      [
+        78,
+        27
+      ],
+      [
+        78,
+        27
+      ],
+      [
+        78,
+        27
+      ],
+      [
+        78,
+        27
+      ]
+    ],
+    "initial_player": [
+      78,
+      27
+    ],
+    "initial_cube": [
+      78,
+      36
+    ],
+    "trace_tail": [
+      [
+        66,
+        55
+      ],
+      [
+        66,
+        55
+      ],
+      [
+        66,
+        55
+      ],
+      [
+        66,
+        55
+      ],
+      [
+        66,
+        55
+      ],
+      [
+        66,
+        55
+      ],
+      [
+        66,
+        55
+      ],
+      [
+        66,
+        55
+      ]
+    ],
+    "final_player": [
+      66,
+      55
+    ],
+    "final_cube": [
+      66,
+      64
+    ],
+    "player_delta": [
+      -12,
+      28
+    ],
+    "cube_delta": [
+      -12,
+      28
+    ],
+    "reward_sum": 25.0,
+    "prefix_reward_sum": 0.0,
+    "done": false,
+    "trunc": false
+  },
+  {
+    "prefix_action": 5,
+    "prefix_action_name": "DOWN",
+    "action": 2,
+    "action_name": "UP",
+    "seed": 0,
+    "wrappers": false,
+    "prefix_trace_tail": [
+      [
+        78,
+        27
+      ],
+      [
+        78,
+        27
+      ],
+      [
+        78,
+        27
+      ],
+      [
+        78,
+        27
+      ],
+      [
+        78,
+        27
+      ],
+      [
+        78,
+        27
+      ],
+      [
+        78,
+        27
+      ],
+      [
+        78,
+        27
+      ]
+    ],
+    "initial_player": [
+      78,
+      27
+    ],
+    "initial_cube": [
+      78,
+      36
+    ],
+    "trace_tail": [
+      [
+        82,
+        -39
+      ],
+      [
+        82,
+        -39
+      ],
+      [
+        82,
+        -39
+      ],
+      [
+        82,
+        -39
+      ],
+      [
+        82,
+        -39
+      ],
+      [
+        82,
+        -39
+      ],
+      [
+        82,
+        -39
+      ],
+      [
+        82,
+        -39
+      ]
+    ],
+    "final_player": [
+      82,
+      -39
+    ],
+    "final_cube": [
+      78,
+      36
+    ],
+    "player_delta": [
+      4,
+      -66
+    ],
+    "cube_delta": [
+      0,
+      0
+    ],
+    "reward_sum": 0.0,
+    "prefix_reward_sum": 0.0,
+    "done": false,
+    "trunc": false
+  },
+  {
+    "prefix_action": 5,
+    "prefix_action_name": "DOWN",
+    "action": 3,
+    "action_name": "RIGHT",
+    "seed": 0,
+    "wrappers": false,
+    "prefix_trace_tail": [
+      [
+        78,
+        27
+      ],
+      [
+        78,
+        27
+      ],
+      [
+        78,
+        27
+      ],
+      [
+        78,
+        27
+      ],
+      [
+        78,
+        27
+      ],
+      [
+        78,
+        27
+      ],
+      [
+        78,
+        27
+      ],
+      [
+        78,
+        27
+      ]
+    ],
+    "initial_player": [
+      78,
+      27
+    ],
+    "initial_cube": [
+      78,
+      36
+    ],
+    "trace_tail": [
+      [
+        94,
+        55
+      ],
+      [
+        94,
+        55
+      ],
+      [
+        94,
+        55
+      ],
+      [
+        94,
+        55
+      ],
+      [
+        94,
+        55
+      ],
+      [
+        94,
+        55
+      ],
+      [
+        94,
+        55
+      ],
+      [
+        94,
+        55
+      ]
+    ],
+    "final_player": [
+      94,
+      55
+    ],
+    "final_cube": [
+      94,
+      64
+    ],
+    "player_delta": [
+      16,
+      28
+    ],
+    "cube_delta": [
+      16,
+      28
+    ],
+    "reward_sum": 325.0,
+    "prefix_reward_sum": 0.0,
+    "done": false,
+    "trunc": false
+  },
+  {
+    "prefix_action": 5,
+    "prefix_action_name": "DOWN",
+    "action": 4,
+    "action_name": "LEFT",
+    "seed": 0,
+    "wrappers": false,
+    "prefix_trace_tail": [
+      [
+        78,
+        27
+      ],
+      [
+        78,
+        27
+      ],
+      [
+        78,
+        27
+      ],
+      [
+        78,
+        27
+      ],
+      [
+        78,
+        27
+      ],
+      [
+        78,
+        27
+      ],
+      [
+        78,
+        27
+      ],
+      [
+        78,
+        27
+      ]
+    ],
+    "initial_player": [
+      78,
+      27
+    ],
+    "initial_cube": [
+      78,
+      36
+    ],
+    "trace_tail": [
+      [
+        66,
+        194
+      ],
+      [
+        66,
+        206
+      ],
+      [
+        66,
+        -41
+      ],
+      [
+        66,
+        -41
+      ],
+      [
+        66,
+        -41
+      ],
+      [
+        66,
+        -41
+      ],
+      [
+        66,
+        -41
+      ],
+      [
+        66,
+        -41
+      ]
+    ],
+    "final_player": [
+      66,
+      -41
+    ],
+    "final_cube": [
+      78,
+      36
+    ],
+    "player_delta": [
+      -12,
+      -68
+    ],
+    "cube_delta": [
+      0,
+      0
+    ],
+    "reward_sum": 0.0,
+    "prefix_reward_sum": 0.0,
+    "done": false,
+    "trunc": false
+  },
+  {
+    "prefix_action": 5,
+    "prefix_action_name": "DOWN",
+    "action": 5,
+    "action_name": "DOWN",
+    "seed": 0,
+    "wrappers": false,
+    "prefix_trace_tail": [
+      [
+        78,
+        27
+      ],
+      [
+        78,
+        27
+      ],
+      [
+        78,
+        27
+      ],
+      [
+        78,
+        27
+      ],
+      [
+        78,
+        27
+      ],
+      [
+        78,
+        27
+      ],
+      [
+        78,
+        27
+      ],
+      [
+        78,
+        27
+      ]
+    ],
+    "initial_player": [
+      78,
+      27
+    ],
+    "initial_cube": [
+      78,
+      36
+    ],
+    "trace_tail": [
+      [
+        66,
+        55
+      ],
+      [
+        66,
+        55
+      ],
+      [
+        66,
+        55
+      ],
+      [
+        66,
+        55
+      ],
+      [
+        66,
+        55
+      ],
+      [
+        66,
+        55
+      ],
+      [
+        66,
+        55
+      ],
+      [
+        66,
+        55
+      ]
+    ],
+    "final_player": [
+      66,
+      55
+    ],
+    "final_cube": [
+      66,
+      64
+    ],
+    "player_delta": [
+      -12,
+      28
+    ],
+    "cube_delta": [
+      -12,
+      28
+    ],
+    "reward_sum": 25.0,
+    "prefix_reward_sum": 0.0,
+    "done": false,
+    "trunc": false
+  }
+]

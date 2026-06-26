@@ -1,0 +1,22 @@
+{
+  "0": {
+    "episodes_until_20m": 4834,
+    "first_global_step": 15104,
+    "last_global_step_le_20m": 19986432,
+    "game_return_mean": 589.955523376086,
+    "game_return_std": 1239.9431788465993,
+    "game_return_last100_mean": 3616.93,
+    "game_return_max": 14198.0,
+    "reward_shaping_last100_mean": 76881.0
+  },
+  "1": {
+    "episodes_until_20m": 5163,
+    "first_global_step": 16384,
+    "last_global_step_le_20m": 19985024,
+    "game_return_mean": 551.8804958357545,
+    "game_return_std": 1461.5094771583704,
+    "game_return_last100_mean": 5222.36,
+    "game_return_max": 15407.0,
+    "reward_shaping_last100_mean": 91313.0
+  }
+}

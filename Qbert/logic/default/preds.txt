@@ -1,0 +1,7 @@
+noop:1:image
+up_to_cube:1:image
+right_to_cube:1:image
+left_to_cube:1:image
+down_to_cube:1:image
+neural_agent:1:image
+logic_agent:1:image

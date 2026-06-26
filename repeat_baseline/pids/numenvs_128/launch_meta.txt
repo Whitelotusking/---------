@@ -1,0 +1,8 @@
+seed=0
+num_envs=128
+num_steps=128
+mp_num_workers=16
+target_episodes=15000
+total_timesteps_cap=200000000
+entrypoint=train_blenderl_mp.py
+launched_at=$(date '+%F %T %Z')

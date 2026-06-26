@@ -1,0 +1,4 @@
+up_to_cube(X):-up_reaches_cube(P,C),cube_unvisited(C).
+right_to_cube(X):-right_reaches_cube(P,C),cube_unvisited(C).
+left_to_cube(X):-left_reaches_cube(P,C),cube_unvisited(C).
+down_to_cube(X):-down_reaches_cube(P,C),cube_unvisited(C).

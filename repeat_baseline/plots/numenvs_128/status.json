@@ -1,0 +1,46 @@
+{
+  "num_envs": 128,
+  "target_episodes": 15000,
+  "updated_at": "2026-06-26 10:35:44",
+  "seeds": {
+    "0": {
+      "episodes": 9332,
+      "latest": {
+        "global_step": 123969152,
+        "processed_return": 6458.0,
+        "raw_return": 130400.0,
+        "length": 108000
+      },
+      "oom": false,
+      "ended": false,
+      "pid": 853909,
+      "alive": true,
+      "reached_target": false
+    },
+    "1": {
+      "episodes": 5626,
+      "latest": {
+        "global_step": 33525760,
+        "processed_return": 16866.0,
+        "raw_return": 130200.0,
+        "length": 108000
+      },
+      "oom": false,
+      "ended": false,
+      "pid": 857207,
+      "alive": true,
+      "reached_target": false
+    },
+    "2": {
+      "episodes": 0,
+      "latest": null,
+      "oom": false,
+      "ended": false,
+      "pid": null,
+      "alive": false,
+      "reached_target": false
+    }
+  },
+  "any_oom": false,
+  "all_done": false
+}

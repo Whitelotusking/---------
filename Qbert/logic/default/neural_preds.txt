@@ -1,0 +1,10 @@
+cube_unvisited:1:ocube
+up_reaches_cube:2:oplayer,ocube
+right_reaches_cube:2:oplayer,ocube
+left_reaches_cube:2:oplayer,ocube
+down_reaches_cube:2:oplayer,ocube
+coily_close:2:oplayer,ocoily
+purple_ball_close:2:oplayer,opurpleball
+red_ball_close:2:oplayer,oredball
+green_ball_close:2:oplayer,ogreenball
+sam_close:2:oplayer,osam
